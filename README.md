@@ -11,6 +11,19 @@
 - HTML5 & CSS3
 - Microsoft SQL Server (MSSQL) & T-SQL
 
+## Örnek Sorgu (Departman Bazlı Personel Sayısı)
+`SELECT d.Ad AS Departman, COUNT(p.PersonelId) AS PersonelSayisi
+FROM Departmanlar d
+LEFT JOIN Personeller p ON p.DepartmanId = d.DepartmanId
+GROUP BY d.Ad;`
+
+
 ## Kurulum
 1. `sql/schema.sql` dosyasını SSMS üzerinden çalıştırın.
 2. `index.html` dosyasını tarayıcıda açarak arayüzü inceleyin.
+
+##Proje Yapısı
+`├── index.html
+└── sql/
+    ├── schema.sql
+    └── queries.sql`
