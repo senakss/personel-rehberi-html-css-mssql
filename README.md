@@ -22,7 +22,7 @@ GROUP BY d.Ad;`
 1. `sql/schema.sql` dosyasını SSMS üzerinden çalıştırın.
 2. `index.html` dosyasını tarayıcıda açarak arayüzü inceleyin.
 
-##Proje Yapısı
+## Proje Yapısı
 `├── index.html
 └── sql/
     ├── schema.sql
